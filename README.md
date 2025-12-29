@@ -74,7 +74,7 @@
 
 - 🤩 I’m looking to collaborate on **AWS and DevOps Projects**
 - 🛠️ I specialize in **AWS, Azure, GCP, Kubernetes, Docker, Terraform** and more
-- ⚡ Always learning, always building!
+- ⚡ Always learning, always building !
 
 ## ⚡ Tech Stack <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="50">
 
@@ -93,5 +93,6 @@
 
 ## ✨ Quote I Live By
 > **Simplify everything you build, empower everyone you teach.**
+> **Results happen overtime not overnight – work hard, stay consistent and be patient.**
 
 ---
